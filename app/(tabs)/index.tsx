@@ -4,7 +4,7 @@ import { StyleSheet, Text, View } from 'react-native';
 export default function HomeScreen() {
   return (
     <View style={styles.container}>
-      <Text style={styles.title}>🚦 Welcome to CrossSafe 🚦</Text>
+      <Text style={styles.title}>🚦 Welcome to Cross 🚦</Text>
       <Text style={styles.subtitle}>
         Your smart pedestrian safety companion.
       </Text>
